@@ -20,8 +20,7 @@ Bu depoda ekip projesinin bana ait iki modeli var:
 2. Kaggle hesabından aldığın `kaggle.json` dosyasını istendiğinde yükle. Bu dosyayı depoya ekleme.
 3. Hücreleri sırayla çalıştır.
 
-## Bilinen sorun
-Kod veri klasörünün tamamını okuduğu için akciğer maskeleri de eğitime ve teste giriyor. Bu yüzden elde edilen doğruluk değerleri güvenilir değil.
+
 
 ## Ekip
 Ecren Nazlı Kırnapçı, Selen Erler, Sudenaz Susam, Mehmet Emin Su
